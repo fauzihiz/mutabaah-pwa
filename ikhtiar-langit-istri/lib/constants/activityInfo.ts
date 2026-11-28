@@ -192,7 +192,7 @@ export const ACTIVITY_INFO: Record<string, ActivityInfo> = {
     },
     isya: {
         ringkasan:
-            'Sholat Magrib menandai masuknya malam. Dianjurkan untuk segera dikerjakan begitu waktunya tiba, tidak ditunda-tunda.',
+            'Sholat Isya dianjurkan untuk segera dikerjakan begitu waktunya tiba, tidak ditunda-tunda.',
         catatan:
             'Termasuk dalam keutamaan umum menyegerakan sholat di awal waktu — "Sholat pada waktunya" adalah amal yang paling dicintai Allah (HR. Bukhari no. 527, Muslim no. 85).',
     },
