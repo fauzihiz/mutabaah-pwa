@@ -23,7 +23,7 @@ export default function Home() {
 
   return (
     <div className="flex-1 flex flex-col min-h-screen" style={{ background: 'var(--bg-surface)' }}>
-      <DashboardHeader onMenuClick={() => {}} />
+      <DashboardHeader />
       <MonthPicker currentDate={currentDate} onDateChange={setCurrentDate} />
       <div className="flex-1">
         <MutabaahGrid currentDate={currentDate} logs={logs || []} onSetStatus={setStatus} />
