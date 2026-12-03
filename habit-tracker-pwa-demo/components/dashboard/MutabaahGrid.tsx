@@ -51,9 +51,6 @@ function getStatusName(status: LogStatus): string {
 }
 
 function getAvailableStatuses(activity: Activity): LogStatus[] {
-    if (activity.category === 'Sholat Tepat Waktu') {
-        return ['done', 'late', 'miss'];
-    }
     return ['done', 'miss'];
 }
 
