@@ -1,0 +1,22 @@
+{
+  "name": "mutabaah-pwa",
+  "version": "1.0.0",
+  "description": "> **A private, offline-first PWA for Muslims to track daily worship habits, build consistency, and reflect on their monthly progress — with no account or cloud storage required.**",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fauzihiz/mutabaah-pwa.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/fauzihiz/mutabaah-pwa/issues"
+  },
+  "homepage": "https://github.com/fauzihiz/mutabaah-pwa#readme"
+}
