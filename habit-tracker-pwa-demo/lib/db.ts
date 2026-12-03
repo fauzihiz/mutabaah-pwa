@@ -1,7 +1,7 @@
 import Dexie, { type Table } from 'dexie';
 import { storage } from './storage';
 
-export type LogStatus = 'done' | 'haid' | 'miss' | 'late';
+export type LogStatus = 'done' | 'miss' | 'late';
 
 export interface ActivityLog {
     id?: number;

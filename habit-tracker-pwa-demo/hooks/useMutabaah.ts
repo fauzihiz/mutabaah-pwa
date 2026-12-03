@@ -5,11 +5,6 @@ import { db, ActivityLog, LogStatus } from '@/lib/db';
 import { ACTIVITIES } from '@/lib/constants/activities';
 import { useMemo } from 'react';
 
-/** Cek apakah aktivitas adalah Sholat Tepat Waktu (satu-satunya yang punya status 'late') */
-function isSholatTepatWaktu(activityId: string): boolean {
-  return ACTIVITIES.some(a => a.id === activityId && a.category === 'Sholat Tepat Waktu');
-}
-
 export function useMutabaahMonth(year: number, month: number) {
   const startDate = `${year}-${String(month + 1).padStart(2, '0')}-01`;
   const endDate = `${year}-${String(month + 1).padStart(2, '0')}-31`;

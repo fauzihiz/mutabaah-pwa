@@ -489,8 +489,6 @@ return (
                 <div className="overflow-y-auto h-full scrollbar-hide pb-24">
                     {CATEGORIES.map(category => {
                         const activities = getActivitiesForCategory(category);
-                        const isUnggulan = category === 'Amalan Unggulan';
-                        if (isUnggulan) return null;
                         return (
                             <div key={category}>
                                 <div className="h-7 px-3 flex items-center border-b" style={{ background: 'var(--bg-surface)', borderColor: 'var(--border)' }}>
@@ -543,8 +541,6 @@ return (
                     <div className="overflow-y-auto scrollbar-hide pb-24">
                         {CATEGORIES.map(category => {
                             const activities = getActivitiesForCategory(category);
-                            const isUnggulan = category === 'Amalan Unggulan';
-                            if (isUnggulan) return null;
                             return (
                                 <div key={category}>
                                     <div className="flex h-7 border-b" style={{ background: 'var(--bg-subtle)', borderColor: 'var(--border)' }}>
