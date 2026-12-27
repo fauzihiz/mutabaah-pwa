@@ -13,16 +13,7 @@ export function DashboardFooter() {
                     v1.0.0 • Built for parents need
                 </p>
                 <div className="flex items-center space-x-1 pt-2">
-                    <span className="text-[10px] font-bold uppercase tracking-widest" style={{ color: 'var(--text-muted)' }}>Crafted by</span>
-                    <a
-                        href="https://fauzihiz.github.io/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-[10px] text-green-600 dark:text-green-400 font-black uppercase tracking-widest flex items-center hover:text-green-700 dark:hover:text-green-300 transition-colors underline decoration-green-500/30 underline-offset-4"
-                    >
-                        FAUZI HIZ
-                        <ExternalLink size={8} className="ml-0.5" />
-                    </a>
+                    <span className="text-[10px] font-bold uppercase tracking-widest" style={{ color: 'var(--text-muted)' }}>By Lisna Lindasari</span>
                 </div>
             </div>
         </footer>
